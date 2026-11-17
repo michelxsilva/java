@@ -4,6 +4,7 @@ public class Pessoa {
     private String nome;
     private int idade;
     private char sexo;
+
 // trabalhando com  this
 
     public String getNome() {
