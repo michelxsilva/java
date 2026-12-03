@@ -1,4 +1,4 @@
-package curso.java.introducao;
+package introduction;
 
 public class TiposPrimitivos {
     public static void main(String[] args) {

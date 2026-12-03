@@ -1,11 +1,18 @@
-package introducaoclasses.domain;
+package entities;
 
-public class Pessoa {
+public class PessoaEntitie {
     private String nome;
     private int idade;
     private char sexo;
 
 // trabalhando com  this
+
+
+    public PessoaEntitie(String nome, int idade, char sexo) {
+        this.nome = nome;
+        this.idade = idade;
+        this.sexo = sexo;
+    }
 
     public String getNome() {
         return nome;
@@ -29,5 +36,14 @@ public class Pessoa {
 
     public void setSexo(char sexo) {
         this.sexo = sexo;
+    }
+
+    @Override
+    public String toString() {
+        return "Pessoa{" +
+                "nome='" + nome + '\'' +
+                ", idade=" + idade +
+                ", sexo=" + sexo +
+                '}';
     }
 }

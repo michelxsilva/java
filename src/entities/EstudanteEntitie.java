@@ -1,24 +1,16 @@
-package introducaoclasses.domain;
+package entities;
 
-public class Estudante {
+public class EstudanteEntitie {
     private String nome;
     private int idade;
     private char turno;
     public static String turma = "3º ano";
-    {
-        System.out.println("Bloco de inicialização");
-    }
 
     // construtor
-    public Estudante(String nome, int idade, char turno) {
+    public EstudanteEntitie(String nome, int idade, char turno) {
         this.nome = nome;
         this.idade = idade;
         this.turno = turno;
-    }
-    //sobrecarga de construtor
-    public Estudante(String nome, int idade, char turno, String turma){
-        this(nome, idade, turno);
-        Estudante.turma = turma;
     }
 
     public String getNome() {
@@ -46,11 +38,11 @@ public class Estudante {
     }
 
     public String getTurma() {
-        return Estudante.turma;
+        return EstudanteEntitie.turma;
     }
 
     public static void setTurma(String turma) {
-        Estudante.turma = turma;
+        EstudanteEntitie.turma = turma;
     }
     public void imprimir(){
         System.out.println(this.nome);

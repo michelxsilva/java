@@ -1,4 +1,4 @@
-package curso.java.introducao;
+package introduction;
 
 public class Matrizes {
     public static void main(String[] args) {
