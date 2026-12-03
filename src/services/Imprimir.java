@@ -1,28 +1,28 @@
 package services;
 
 import entities.EstudanteEntitie;
-import entities.PessoaEntitie;
+import entities.Pessoa;
 
 
 public class Imprimir {
-    private PessoaEntitie pessoaEntitie;
+    private Pessoa pessoa;
     private EstudanteEntitie estudanteEntitie;
     
-    public Imprimir(PessoaEntitie pessoaEntitie) {
-        this.pessoaEntitie = pessoaEntitie;
+    public Imprimir(Pessoa pessoa) {
+        this.pessoa = pessoa;
     }
 
-    public Imprimir(PessoaEntitie pessoaEntitie, EstudanteEntitie estudanteEntitie) {
-     this(pessoaEntitie);
+    public Imprimir(Pessoa pessoa, EstudanteEntitie estudanteEntitie) {
+     this(pessoa);
      this.estudanteEntitie = estudanteEntitie;
     }
 
-    public PessoaEntitie getPessoa() {
-        return pessoaEntitie;
+    public Pessoa getPessoa() {
+        return pessoa;
     }
 
-    public void setPessoa(PessoaEntitie pessoaEntitie) {
-        this.pessoaEntitie = pessoaEntitie;
+    public void setPessoa(Pessoa pessoa) {
+        this.pessoa = pessoa;
     }
 
     public EstudanteEntitie getEstudante() {

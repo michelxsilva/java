@@ -1,15 +1,19 @@
 package controller;
 
-import entities.PessoaEntitie;
+import entities.Pessoa;
 import services.Imprimir;
 
 public class PessoaController {
     public static void main(String[] args) {
-        PessoaEntitie pessoaEntitie1 = new PessoaEntitie( "Michel",36,'M');
-        PessoaEntitie pessoaEntitie2 = new PessoaEntitie("Paula", 30, 'F');
-        Imprimir imprimir = new Imprimir(pessoaEntitie1);
+        Pessoa pessoa1 = new Pessoa( "Michel",36,'M');
+        Pessoa pessoa2 = new Pessoa("Paula", 30, 'F');
 
-        imprimir.imprimirPessoa();
+
+        Pessoa[] Pessoa = new Pessoa[]{pessoa1, pessoa2};
+        for (Pessoa pessoa: Pessoa){
+            Imprimir imprimir = new Imprimir(pessoa);
+            imprimir.imprimirPessoa();
+        }
 
 
     }
