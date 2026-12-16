@@ -1,17 +1,28 @@
 package entities;
 
+import java.time.LocalDate;
+
 public class Pessoa {
+
+    // modificadores de acessos private, public, protected
     private String nome;
     private int idade;
     private char sexo;
+    private double altura;
 
-// trabalhando com  this
-
-
-    public Pessoa(String nome, int idade, char sexo) {
+    public Pessoa(String nome, int idade, char sexo, double altura) {
         this.nome = nome;
         this.idade = idade;
         this.sexo = sexo;
+        this.altura = altura;
+    }
+
+    public double getAltura() {
+        return altura;
+    }
+
+    public void setAltura(double altura) {
+        this.altura = altura;
     }
 
     public String getNome() {
@@ -38,12 +49,17 @@ public class Pessoa {
         this.sexo = sexo;
     }
 
+    public int anoNascimento(){
+     return LocalDate.now().getYear() - idade;
+    }
+
     @Override
     public String toString() {
-        return "Pessoa{" +
-                "nome='" + nome + '\'' +
-                ", idade=" + idade +
-                ", sexo=" + sexo +
+        return "Pessoa {" +
+                "nome =  " + nome + '\'' +
+                ", idade = " + idade +
+                ", sexo = " + sexo +
+                ", altura = " + altura +
                 '}';
     }
 }
