@@ -5,16 +5,26 @@ import java.time.LocalDate;
 public class Pessoa {
 
     // modificadores de acessos private, public, protected
+    private int id;
     private String nome;
     private int idade;
     private char sexo;
     private double altura;
 
-    public Pessoa(String nome, int idade, char sexo, double altura) {
+    public Pessoa(int id, String nome, int idade, char sexo, double altura) {
+        this.id = id;
         this.nome = nome;
         this.idade = idade;
         this.sexo = sexo;
         this.altura = altura;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
     }
 
     public double getAltura() {
