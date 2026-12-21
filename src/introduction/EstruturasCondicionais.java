@@ -46,9 +46,7 @@ public class EstruturasCondicionais {
             case 7:
                 System.out.println("Sabado");
                 break;
-            default:
-                System.out.println("Opção inválida");
-                break;
+
         }
 
     }
