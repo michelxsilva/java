@@ -66,10 +66,11 @@ public class Pessoa {
     @Override
     public String toString() {
         return "Pessoa {" +
+                "id = " + id + '\'' +
                 "nome =  " + nome + '\'' +
-                ", idade = " + idade +
-                ", sexo = " + sexo +
-                ", altura = " + altura +
+                "idade = " + idade +  '\'' +
+                "sexo = " + sexo + '\'' +
+                "altura = " + altura +
                 '}';
     }
 }

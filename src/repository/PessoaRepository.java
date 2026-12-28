@@ -6,7 +6,7 @@ import java.util.ArrayList;
 
 public class PessoaRepository {
     private final ArrayList<Pessoa> pessoas = new ArrayList<>();
-
+    private int proximoId = 1;
 
     public void criarPessoa(Pessoa pessoa){
 
@@ -29,13 +29,14 @@ public class PessoaRepository {
 
         return null;
     }
-    public Pessoa buscarPorId(int id){
-        for (Pessoa pessoa: pessoas){
-            if(id == pessoa.getId()){
+    public Pessoa buscarPorId(int id) {
+        for (Pessoa pessoa : pessoas) {
+            if (pessoa.getId() == id) {
                 return pessoa;
             }
         }
-        return  null;
+
+        return null;
     }
     public void pessoaEncontrada(String nome){
 
@@ -47,5 +48,35 @@ public class PessoaRepository {
            }
        }
 
+    public void pessoaEncontradaPorId(int id){
+
+        Pessoa pessoa = this.buscarPorId(id);
+        if (pessoa!= null){
+            System.out.println("Pessoa localizada: " + pessoa);
+        } else {
+            System.out.println("Pessoa não encontrada.");
+        }
+    }
+    public Pessoa atualizarPessoa(String nome, Integer idade, Character genero, Double altura){
+        Pessoa pessoa = this.buscarPorNome(nome);
+        if (pessoa != null) {
+            pessoa.setIdade(idade != null ? idade : pessoa.getIdade());
+            pessoa.setSexo(genero != null ? genero : pessoa.getSexo());
+            pessoa.setAltura(altura != null ? altura : pessoa.getAltura());
+
+            return pessoa;
+        }
+         return null;
+    }
+    public void removerPessoa(String nome){
+        Pessoa pessoa = this.buscarPorNome(nome);
+        if(pessoa != null){
+            pessoas.remove(pessoa.getId());
+        }
+
+    }
+    public int gerarNovoId(){
+        return proximoId++;
+    }
 
 }
