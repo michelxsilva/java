@@ -129,13 +129,13 @@ public class PessoaRepository {
     }
 
     // ATUALIZAR NOME
-    public Pessoa atualizarPessoa(String nome) {
+    public Pessoa atualizarPessoa(String nomeAtual, String nomeNovo) {
 
-        Pessoa pessoa = this.buscarPorNome(nome);
+        Pessoa pessoa = this.buscarPorNome(nomeAtual);
 
         if (pessoa != null) {
 
-            pessoa.setNome(nome != null ? nome : pessoa.getNome());
+            pessoa.setNome(nomeNovo != null ? nomeNovo : pessoa.getNome());
 
             return pessoa;
         }
